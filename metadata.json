@@ -1,0 +1,8 @@
+{
+  "name": "Maxthon Video Asset Center",
+  "description": "A sophisticated video asset management system and built-in player for Maxthon Browser, featuring intelligent playback tracking and AI insight readiness.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
